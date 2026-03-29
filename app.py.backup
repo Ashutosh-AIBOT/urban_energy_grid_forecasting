@@ -1,0 +1,15 @@
+import streamlit as st
+
+st.set_page_config(page_title="Energy", page_icon="⚡")
+
+with st.sidebar:
+    st.title("⚡ Project 10")
+    page = st.radio("Nav:", ["📊 Dashboard","🔮 Predict"])
+
+if page=="📊 Dashboard":
+    st.title("⚡ Energy Forecasting")
+    st.metric("Best R2", "1.0")
+elif page=="🔮":
+    st.title("🔮 Forecast Energy")
+
+st.caption("Project 10")

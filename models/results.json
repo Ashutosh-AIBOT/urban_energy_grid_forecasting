@@ -1,0 +1,37 @@
+{
+  "Polynomial": {
+    "r2": 1.0,
+    "rmse": 0.0187,
+    "mae": 0.0139,
+    "mape": 0.0,
+    "train_time_sec": 1.2
+  },
+  "Lasso": {
+    "r2": 1.0,
+    "rmse": 1.677,
+    "mae": 1.2846,
+    "mape": 0.0043,
+    "train_time_sec": 24.56
+  },
+  "ElasticNet": {
+    "r2": 1.0,
+    "rmse": 10.0655,
+    "mae": 7.7996,
+    "mape": 0.0255,
+    "train_time_sec": 100.3
+  },
+  "SVR": {
+    "r2": 0.7505,
+    "rmse": 3176.8289,
+    "mae": 2365.8098,
+    "mape": 7.5954,
+    "train_time_sec": 60.62
+  },
+  "SARIMA": {
+    "r2": -1.1814,
+    "rmse": 6942.9837,
+    "mae": 6115.3736,
+    "mape": 20.8826,
+    "train_time_sec": 0
+  }
+}
